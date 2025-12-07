@@ -1,0 +1,5 @@
+SECRET_KEY = "SECRET_123456789"
+ALGORITHM = "HS256"
+ACCESS_TOKEN_EXPIRE_HOURS = 12
+
+DATABASE_URL = "mysql+pymysql://root:11032003@localhost/billiards_manager"
